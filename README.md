@@ -1,4 +1,15 @@
-## Hi there 👋
+# Embedded Systems Engineer
+
+I specialize in embedded systems and hardware development.
+
+## Experience
+- SPI communication systems
+- Low power embedded design
+- Hardware + firmware integration
+- MCU-based system development
+
+## Note
+Most of my professional work is private and not published in public repositories.
 
 <!--
 **NichitaVieru422/NichitaVieru422** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
